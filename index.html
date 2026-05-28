@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drogão Popular - Cuidando de você!</title>
+    
+    <meta name="description" content="Rede Drogão Popular - Produtos farmacêuticos, cosméticos e higiene pessoal com qualidade e preços acessíveis em Chapadão do Sul.">
+    <meta property="og:title" content="Drogão Popular - Cuidando de você!">
+    <meta property="og:description" content="Rede Drogão Popular - Produtos farmacêuticos, cosméticos e higiene pessoal.">
+    <meta property="og:image" content="http://drogaopopularmt.com.br/img/1.jpeg">
+    <meta property="og:url" content="http://drogaopopularmt.com.br/">
+    <meta property="og:type" content="website">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            DEFAULT: '#e30613',
+                            dark: '#c1040f'
+                        },
+                        secondary: {
+                            DEFAULT: '#ffed00',
+                            dark: '#d9ca00'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="antialiased bg-gray-50 text-gray-800">
+
+    <header id="header" class="fixed w-full top-0 z-40 transition-transform duration-300 glass border-b border-white/30 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="#inicio" class="text-3xl font-bold text-primary flex items-center gap-2">
+                        <span class="bg-primary text-white rounded-full w-10 h-10 flex items-center justify-center text-2xl pb-1">+</span>
+                        <div class="leading-none">
+                            <span class="block text-sm text-gray-700 tracking-widest font-light">REDE</span>
+                            <span class="block text-xl font-black uppercase">Drogão Popular</span>
+                        </div>
+                    </a>
+                </div>
+                
+                <nav class="hidden md:flex space-x-8 items-center">
+                    <a href="#inicio" class="text-gray-700 hover:text-primary font-medium transition">Início</a>
+                    <a href="#sobre" class="text-gray-700 hover:text-primary font-medium transition">Sobre Nós</a>
+                    <a href="#servicos" class="text-gray-700 hover:text-primary font-medium transition">Serviços</a>
+                    <a href="#galeria" class="text-gray-700 hover:text-primary font-medium transition">Galeria</a>
+                    <a href="#contato" class="text-gray-700 hover:text-primary font-medium transition">Contato</a>
+                    
+                    <a href="https://wa.me/5567998833760" target="_blank" class="flex items-center gap-2 bg-primary hover:bg-primary-dark text-white px-5 py-2.5 rounded-full font-semibold shadow-lg shadow-primary/30 transition transform hover:-translate-y-0.5">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+                        Peça pelo WhatsApp
+                    </a>
+                </nav>
+
+                <div class="md:hidden flex items-center">
+                    <button id="menu-btn" class="text-gray-700 hover:text-primary focus:outline-none">
+                        <svg class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden glass-dark absolute w-full border-t border-white/20 shadow-xl">
+            <div class="px-2 pt-2 pb-6 space-y-1 sm:px-3 text-center">
+                <a href="#inicio" class="block px-3 py-3 text-white hover:bg-white/10 rounded-md font-medium text-lg">Início</a>
+                <a href="#sobre" class="block px-3 py-3 text-white hover:bg-white/10 rounded-md font-medium text-lg">Sobre Nós</a>
+                <a href="#servicos" class="block px-3 py-3 text-white hover:bg-white/10 rounded-md font-medium text-lg">Serviços</a>
+                <a href="#galeria" class="block px-3 py-3 text-white hover:bg-white/10 rounded-md font-medium text-lg">Galeria</a>
+                <a href="#contato" class="block px-3 py-3 text-white hover:bg-white/10 rounded-md font-medium text-lg">Contato</a>
+                <a href="https://wa.me/5567998833760" target="_blank" class="block px-3 py-3 mt-4 text-white bg-primary rounded-md font-bold text-lg flex items-center justify-center gap-2">
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+                    Pedir pelo WhatsApp
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <section id="inicio" class="relative h-screen flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img src="img/1.jpeg" alt="Interior Drogão Popular" class="w-full h-full object-cover">
+            <div class="absolute inset-0 bg-black/60"></div>
+        </div>
+        
+        <div class="relative z-10 text-center px-4 max-w-4xl glass p-10 rounded-3xl border border-white/20 animate-fade-in-up">
+            <h1 class="text-5xl md:text-7xl font-black text-white mb-6 uppercase tracking-tight drop-shadow-md">
+                Drogão <span class="text-secondary">Popular</span>
+            </h1>
+            <p class="text-xl md:text-3xl text-gray-100 font-light mb-10 drop-shadow">
+                Fazendo muito + por você!
+            </p>
+            <a href="https://wa.me/5567998833760" target="_blank" class="inline-flex items-center gap-3 bg-secondary hover:bg-secondary-dark text-gray-900 px-8 py-4 rounded-full text-lg md:text-xl font-bold transition transform hover:scale-105 shadow-[0_0_20px_rgba(255,237,0,0.4)]">
+                <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+                Faça seu Pedido Agora
+            </a>
+        </div>
+    </section>
+
+    <section id="sobre" class="py-24 relative overflow-hidden bg-white">
+        <div class="absolute top-[-50px] right-[-50px] w-64 h-64 bg-secondary/20 rounded-full blur-3xl z-0"></div>
+        <div class="absolute bottom-[-50px] left-[-50px] w-80 h-80 bg-primary/10 rounded-full blur-3xl z-0"></div>
+        
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
+            <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-6">Sobre Nós</h2>
+            <div class="w-24 h-1 bg-primary mx-auto mb-10 rounded-full"></div>
+            
+            <div class="glass bg-gray-50/50 p-8 md:p-12 rounded-3xl text-lg text-gray-700 leading-relaxed shadow-xl border border-gray-100">
+                <p class="mb-6">
+                    Somos uma empresa dedicada ao cuidado com a saúde e ao bem-estar da população, oferecendo produtos farmacêuticos, cosméticos e itens de higiene com qualidade e preços acessíveis. A empresa atua no comércio varejista de medicamentos, sempre buscando atender seus clientes com responsabilidade, confiança e compromisso com a saúde.
+                </p>
+                <p class="mb-6">
+                    Nosso objetivo é facilitar o acesso da comunidade a produtos essenciais para o dia a dia, garantindo atendimento humanizado e orientado para as necessidades de cada cliente. Trabalhamos com medicamentos, produtos de perfumaria, higiene pessoal e outros itens relacionados ao cuidado e à qualidade de vida.
+                </p>
+                <p>
+                    Acreditamos que saúde deve ser acessível a todos. Por isso, buscamos constantemente oferecer um atendimento próximo, preços justos e um ambiente confiável para que nossos clientes encontrem tudo o que precisam em um só lugar. Com seriedade, transparência e dedicação, seguimos trabalhando para ser uma referência em atendimento farmacêutico e conveniência para a comunidade.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="servicos" class="py-24 bg-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-6">Nossos Serviços</h2>
+                <div class="w-24 h-1 bg-primary mx-auto rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                
+                <div class="glass bg-white/60 p-10 rounded-3xl text-center shadow-lg border border-white hover:-translate-y-2 transition duration-300">
+                    <svg class="w-16 h-16 text-primary mx-auto mb-6" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"> 
+                        <g fill="currentColor"> 
+                            <path fill="none" d="M0 0H24V24H0z" /> 
+                            <path d="M19 2v2h-2v3c1.657 0 3 1.343 3 3v11c0 .552-.448 1-1 1H5c-.552 0-1-.448-1-1V10c0-1.657 1.343-3 3-3V4H5V2h14zm-2 7H7c-.552 0-1 .448-1 1v10h12V10c0-.552-.448-1-1-1zm-4 2v2h2v2h-2.001L13 17h-2l-.001-2H9v-2h2v-2h2zm2-7H9v3h6V4z" /> 
+                        </g> 
+                    </svg>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Medicamentos</h3>
+                    <p class="text-gray-600">Ampla variedade de produtos farmacêuticos, éticos e genéricos, garantindo saúde e segurança para você e sua família.</p>
+                </div>
+
+                <div class="glass bg-white/60 p-10 rounded-3xl text-center shadow-lg border border-white hover:-translate-y-2 transition duration-300">
+                    <svg class="w-16 h-16 text-primary mx-auto mb-6" fill="currentColor" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 442 442" xml:space="preserve"> 
+                        <g> 
+                            <path d="M231.5,50.5c0-5.79-4.71-10.5-10.5-10.5c-5.79,0-10.5,4.71-10.5,10.5S215.21,61,221,61C226.79,61,231.5,56.29,231.5,50.5z" /> 
+                            <path d="M346,163.682h-60V122c0-5.522-4.478-10-10-10h-10V10c0-5.523-4.478-10-10-10h-70c-5.523,0-10,4.477-10,10v102h-10 c-5.523,0-10,4.478-10,10v41.682H96c-11.028,0-20,8.972-20,20V422c0,11.028,8.972,20,20,20h250c11.028,0,20-8.972,20-20V183.682 C366,172.653,357.028,163.682,346,163.682z M196,20h50v92h-50V20z M96,422V183.682h70c5.523,0,10-4.477,10-10V132h35v71.682h-85 c-5.523,0-10,4.478-10,10V392c0,5.522,4.477,10,10,10h190c5.522,0,10-4.478,10-10v-60.892c0-5.522-4.478-10-10-10s-10,4.478-10,10 V382H136V223.682h75V352c0,5.522,4.477,10,10,10c5.523,0,10-4.478,10-10V223.682h75V297c0,5.522,4.478,10,10,10s10-4.478,10-10 v-83.318c0-5.522-4.478-10-10-10h-85V132h35v41.682c0,5.523,4.478,10,10,10h70L346.002,422H96z" /> 
+                        </g> 
+                    </svg>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Perfumaria</h3>
+                    <p class="text-gray-600">Linha completa de cosméticos e itens de higiene pessoal. Cuidar de você também faz parte da nossa essência.</p>
+                </div>
+
+                <div class="glass bg-white/60 p-10 rounded-3xl text-center shadow-lg border border-white hover:-translate-y-2 transition duration-300">
+                    <svg class="w-16 h-16 text-primary mx-auto mb-6" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="10" cy="6" r="4" stroke="currentColor" stroke-width="1.5"/>
+                        <path d="M19 2C19 2 21 3.2 21 6C21 8.8 19 10 19 10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                        <path d="M17 4C17 4 18 4.6 18 6C18 7.4 17 8 17 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                        <path d="M17.9975 18C18 17.8358 18 17.669 18 17.5C18 15.0147 14.4183 13 10 13C5.58172 13 2 15.0147 2 17.5C2 19.9853 2 22 10 22C12.231 22 13.8398 21.8433 15 21.5634" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                    </svg>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Atendimento</h3>
+                    <p class="text-gray-600">Profissionais qualificados para oferecer um atendimento próximo, transparente e totalmente humanizado.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="galeria" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-6">Nossa Galeria</h2>
+                <div class="w-24 h-1 bg-primary mx-auto rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
+                <div class="overflow-hidden rounded-2xl shadow-md cursor-pointer group">
+                    <img src="img/1.jpeg" alt="Fachada" class="w-full h-64 object-cover transform transition duration-500 group-hover:scale-110">
+                </div>
+                <div class="overflow-hidden rounded-2xl shadow-md cursor-pointer group">
+                    <img src="img/2.jpeg" alt="Fraldas" class="w-full h-64 object-cover transform transition duration-500 group-hover:scale-110">
+                </div>
+                <div class="overflow-hidden rounded-2xl shadow-md cursor-pointer group">
+                    <img src="img/3.jpeg" alt="Perfumaria" class="w-full h-64 object-cover transform transition duration-500 group-hover:scale-110">
+                </div>
+                <div class="overflow-hidden rounded-2xl shadow-md cursor-pointer group">
+                    <img src="img/4.jpeg" alt="Corredores" class="w-full h-64 object-cover transform transition duration-500 group-hover:scale-110">
+                </div>
+                <div class="overflow-hidden rounded-2xl shadow-md cursor-pointer group">
+                    <img src="img/6.jpeg" alt="Acessórios" class="w-full h-64 object-cover transform transition duration-500 group-hover:scale-110">
+                </div>
+                <div class="overflow-hidden rounded-2xl shadow-md cursor-pointer group">
+                    <img src="img/8.jpeg" alt="Atendimento" class="w-full h-64 object-cover transform transition duration-500 group-hover:scale-110">
+                </div>
+                <div class="overflow-hidden rounded-2xl shadow-md cursor-pointer group">
+                    <img src="img/7.jpeg" alt="Medicamentos Oferta" class="w-full h-64 object-cover transform transition duration-500 group-hover:scale-110">
+                </div>
+                <div class="overflow-hidden rounded-2xl shadow-md cursor-pointer group md:col-span-2">
+                    <img src="img/9.jpeg" alt="Balcão" class="w-full h-64 object-cover transform transition duration-500 group-hover:scale-110">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="py-24 bg-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-6">Contato e Localização</h2>
+                <div class="w-24 h-1 bg-primary mx-auto rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 bg-white rounded-3xl shadow-xl overflow-hidden glass">
+                
+                <div class="p-10 flex flex-col justify-center bg-white/80">
+                    <h3 class="text-3xl font-bold text-gray-900 mb-8">Informações da Loja</h3>
+                    
+                    <ul class="space-y-6 text-gray-700">
+                        <li class="flex items-start gap-4">
+                            <div class="bg-primary/10 p-3 rounded-full text-primary">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>
+                            </div>
+                            <div>
+                                <p class="text-sm font-semibold text-gray-500 uppercase tracking-wider">Razão Social</p>
+                                <p class="text-lg font-medium">R. B. L. CAMPOS LTDA</p>
+                                <p class="text-sm">CNPJ: 66.500.702/0001-42</p>
+                            </div>
+                        </li>
+                        
+                        <li class="flex items-start gap-4">
+                            <div class="bg-primary/10 p-3 rounded-full text-primary">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                            </div>
+                            <div>
+                                <p class="text-sm font-semibold text-gray-500 uppercase tracking-wider">Endereço</p>
+                                <p class="text-lg">Av Mato Grosso do Sul, 108</p>
+                                <p class="text-md text-gray-600">Flamboyant - Chapadão do Sul, MS</p>
+                                <p class="text-sm text-gray-500">CEP: 79.560-000</p>
+                            </div>
+                        </li>
+                        
+                        <li class="flex items-start gap-4">
+                            <div class="bg-primary/10 p-3 rounded-full text-primary">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                            </div>
+                            <div>
+                                <p class="text-sm font-semibold text-gray-500 uppercase tracking-wider">Telefones</p>
+                                <p class="text-lg">(64) 8452-7012</p>
+                                <p class="text-lg">(67) 99883-3760</p>
+                            </div>
+                        </li>
+                        
+                        <li class="flex items-start gap-4">
+                            <div class="bg-primary/10 p-3 rounded-full text-primary">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                            </div>
+                            <div>
+                                <p class="text-sm font-semibold text-gray-500 uppercase tracking-wider">E-mail</p>
+                                <p class="text-lg break-all">DROGAOPOPULARCHAPSUL@GMAIL.COM</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="h-96 lg:h-[600px] w-full">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3780.207399896561!2d-52.62476562417742!3d-18.79510168235282!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x937c4dbb5b31e9c1%3A0xc6b677a83d3b7305!2sAv.%20Mato%20Grosso%20do%20Sul%2C%20108%20-%20Flamboyant%2C%20Chapad%C3%A3o%20do%20Sul%20-%20MS%2C%2079560-000!5e0!3m2!1spt-BR!2sbr!4v1716912345678!5m2!1spt-BR!2sbr" 
+                        class="w-full h-full border-0" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-gray-900 text-white pt-16 pb-8 border-t-4 border-primary">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-6 text-center md:text-left">
+                <div>
+                    <h4 class="text-2xl font-bold text-secondary mb-2">Rede Drogão Popular</h4>
+                    <p class="text-gray-400 text-sm">R. B. L. CAMPOS LTDA - CNPJ: 66.500.702/0001-42</p>
+                </div>
+                
+                <div class="flex flex-col items-center md:items-end gap-2">
+                    <a href="#" id="open-modal" class="text-gray-400 hover:text-white text-sm transition underline">Política de Privacidade</a>
+                    <p class="text-gray-500 text-sm">&copy; 2026 Drogão Popular. Todos os direitos reservados.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div id="modal" class="fixed inset-0 z-50 hidden bg-black/60 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white rounded-3xl max-w-2xl w-full max-h-[80vh] overflow-y-auto shadow-2xl animate-fade-in-up">
+            <div class="p-8">
+                <div class="flex justify-between items-center mb-6">
+                    <h2 class="text-2xl font-bold text-gray-900">Política de Privacidade</h2>
+                    <button id="close-modal" class="text-gray-400 hover:text-primary transition focus:outline-none">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+                    </button>
+                </div>
+                
+                <div class="space-y-4 text-gray-600">
+                    <p>A Rede Drogão Popular respeita a sua privacidade e garante o sigilo total das informações que você nos fornece, se aplicável. Esta política destina-se a informar você sobre como gerenciamos e tratamos os dados em nosso site institucional.</p>
+                    
+                    <h3 class="text-lg font-bold text-gray-800 mt-6">1. Coleta de Dados</h3>
+                    <p>Nosso site possui caráter estritamente institucional e informativo. Não possuímos formulários de cadastro, nem exigimos criação de contas para navegação. A interação via botão de WhatsApp redireciona o usuário para o aplicativo externo, sujeito aos termos e políticas do próprio WhatsApp.</p>
+                    
+                    <h3 class="text-lg font-bold text-gray-800 mt-6">2. Uso de Cookies</h3>
+                    <p>Podemos utilizar cookies estritamente necessários para o funcionamento adequado da landing page e para melhorar a experiência de navegação. Nenhum dado sensível ou de identificação pessoal é retido ou comercializado.</p>
+                    
+                    <h3 class="text-lg font-bold text-gray-800 mt-6">3. Links Externos</h3>
+                    <p>Nosso site pode conter links para sites externos ou aplicativos (como o Google Maps e WhatsApp) cujas políticas de privacidade não são de nossa responsabilidade. Recomendamos a leitura das políticas dessas plataformas.</p>
+                    
+                    <h3 class="text-lg font-bold text-gray-800 mt-6">4. Atualizações</h3>
+                    <p>Esta política de privacidade pode passar por atualizações. Desta forma, recomendamos visitar periodicamente esta página para que você tenha conhecimento sobre as modificações.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
